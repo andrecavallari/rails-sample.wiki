@@ -1,18 +1,5 @@
 This is the simple store example, you can create segments and create a calculation for final price for each product based on the segment, for example, if you have a product with price of $100 in a segment wich have a calculation `price + (price * 0.1)` then the final price for this product will be $110.
 
-# Contents
-
-* [Segments](#segments)
-  * [List segments](#list-segments)]
-  * [Create segment](#create-segment)
-  * [Update segment](#update-segment)
-  * [Delete segment](#delete-segment)
-* [Products](#products)
-  * [List products](#list-products)
-  * [Create product](#create-product)
-  * [Update product](#update-product)
-  * [Delete product](#delete-product)
-
 # Segments
 
 The segments are like categories, you can create segments and assign them to products, each segment can have it´s own calculation.
