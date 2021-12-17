@@ -1,15 +1,5 @@
 This is the filesystem part of this app, you can create directories with subdirectories and upload files.
 
-* [Directories](#directories)
-  * [List directories](#list-directories)
-  * [Create directory](#create-a-directory)
-  * [Update directory](#update-a-directory)
-  * [Delete directory](#delete-a-directory)
-* [Files](#files)
-  * [Upload a file](#upload-a-file)
-  * [Update a file](#update-a-file)
-  * [Delete a file](#delete-a-file)
-
 # Directories
 
 ## List directories
