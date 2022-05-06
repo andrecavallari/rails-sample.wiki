@@ -140,7 +140,7 @@ Creates a product, the params should be `name`, `price` and `segment_id` only, a
     "name": "Gamer notebook",
     "price": 1000.0,
     "segment_id": 1
-	}
+  }
 }
 ```
 
