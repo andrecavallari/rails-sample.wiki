@@ -24,7 +24,7 @@ The segments are like categories, you can create segments and assign them to pro
     "id": 2,
     "created_at": "2021-08-21T20:38:22.763Z",
     "updated_at": "2021-08-21T20:38:22.763Z",
-    "name": "Importe",
+    "name": "Imported",
     "operation": "price + (price * 0.1)"
   }
 ]
