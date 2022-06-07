@@ -29,7 +29,7 @@ Params are in json format, you should send `amount`, wich the default is `1.0`, 
 }
 ```
 
-This consumer will fetch the current currency from [Api Layer](apilayer.com) and reply to the queue defined in `reply_to` property.
+This consumer will fetch the current currency from [Api Layer](https://apilayer.com) and reply to the queue defined in `reply_to` property.
 
 # Rpc client
 `Class Mq::Rpc`
