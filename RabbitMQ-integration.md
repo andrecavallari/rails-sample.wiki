@@ -1,7 +1,7 @@
-## Running the server
+# Running the server
 From the root of the project, execute `bin/bunny_server`, in less than a second the server should be running.
 
-## TweetWeatherConsumer
+# TweetWeatherConsumer
 This consumer listen in `sample.in` wich binds in `weather.out`, so everything published in `weather.out` will call this consumer, the required data is in json format and the required parameter are `city` and `state`, for example:
 
 ```json
@@ -11,12 +11,12 @@ This consumer listen in `sample.in` wich binds in `weather.out`, so everything p
 }
 ```
 
-#### What does this consumer do?
+### What does this consumer do?
 - Fetch weather information from `openweathermap.org` api based on city and state params
 - Format the response to a tweet
 - Tweets the message
 
-## Rpc::CurrencyConsumer
+# Rpc::CurrencyConsumer
 This consumer listen on `rpc.currency` and has no bindings, so to publish to this queue you need to publish on default queue using `rpc.currency` as routing_key, you can (and should) use [Rpc Client](#Rpc-Client) to perform this action, since the Rpc Client will have a queue for the response.
 
 Params are in json format, you should send `amount`, wich the default is `1.0`, `from` wich default is `USD` and `to` wich default is `BRL`, like the example:
